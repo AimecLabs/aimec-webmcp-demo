@@ -17,9 +17,16 @@ and execution evidence, so users can inspect what ran and what it returned.
 This is a runnable, deliberately narrow demo export. It is **not the full private
 AIMEC platform** and does not require access to that platform or its Git history.
 
+## Hands-on exercises
+
+- [Trace two WebMCP jobs](docs/TRACE_A_JOB.md) from submission to saved evidence. Learn what to check after a timeout.
+- [Check the invoice pilot's break-even point](docs/INVOICE_BREAK_EVEN.md) by varying automation share and review time.
+
+For background on the local inference and agent infrastructure behind these exercises, see [AIMEC Labs](https://aimec.io/labs/).
+
 ## What you can try
 
-1. Open the live demo and select **Invoice automation**.
+1. Open the demo locally (see setup below) and select **Invoice automation**.
 2. Review the synthetic assumptions: staffing, time spent, automation percentage,
    operating costs and readiness scores.
 3. Select **Run Analyst → Architect** once. The first CPU inference may take several minutes.
